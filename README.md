@@ -10,6 +10,8 @@ adjustable reading speed, and real pause/resume.
 
 ![Library](docs/screenshots/library.png)
 
+![Processing monitor](docs/screenshots/processing-monitor.png)
+
 ![Camera capture](docs/screenshots/camera-capture.png)
 
 ![Phone capture](docs/screenshots/phone-capture.png)
