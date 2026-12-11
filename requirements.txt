@@ -1,0 +1,9 @@
+pytesseract>=0.3.10
+pdf2image>=1.16.0
+pdfplumber>=0.10.0
+Pillow>=10.0.0
+numpy>=1.24
+edge-tts>=7.0.0
+langdetect>=1.0.9
+pygame>=2.5.0
+opencv-python-headless>=4.8.0

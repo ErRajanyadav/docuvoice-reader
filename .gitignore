@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.whl
+data/documents.db
+data/captures/*
+!data/captures/.gitkeep
+data/audio_cache/
+data/debug_preprocessed/
+.env
